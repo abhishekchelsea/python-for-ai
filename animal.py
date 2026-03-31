@@ -142,7 +142,6 @@ print(golden.describe())  # Buddy is a Golden Retriever
 print(golden.is_pet)      # True (inherited from Animal)
 
 
-
 class BaseModel:
     def __init__(self, model_name):
         self.model_name = model_name
